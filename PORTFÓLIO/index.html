@@ -1,0 +1,150 @@
+
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tino Markus | Portfólio</title>
+    <link rel="stylesheet" href="styles.css">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" type="text/css" href="https://cdn.jsdelivr.net/npm/toastify-js/src/toastify.min.css">
+    <script type="text/javascript"src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/toastify-js"></script>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    
+</head>
+
+<body>
+    
+    <nav class="navegacao">
+        <ul class="menu">
+            <li>
+                <a href="#inicio" class="menuLink">Início</a>
+            </li>
+            <li>
+                <a href="#sobre" class="menuLink">Sobre</a>
+            </li>
+            <li>
+                <a href="#projetos" class="menuLink">Projetos</a>
+            </li>
+            <li>
+                <a href="#contatos" class="menuLink">Contato</a>
+            </li>
+        </ul>
+        
+
+    </nav>
+    
+    <main id="inicio" class="cabecalho">
+        <canvas id="threads-bg"></canvas>
+        
+        <h1>Olá, me chamo <span>Tino Markus Bueno Navarro</span>!</h1>
+        <p class="cabecalhoSubtitulo">Estudante de Ciência da Computação</p>
+        
+    </main>
+    <section id="sobre" class="sobre">
+    <h2 class="tituloSobre">Sobre mim</h2>
+    <div class="sobreBox">
+
+        <div class="sobreTexto">
+            <p class="sobreParagrafo">
+                Olá, seja bem-vindo(a)! 👋
+                <br><br>
+                Sou estudante de Ciência da Computação e este é apenas o começo da minha jornada no mundo da programação. Sempre fui curioso sobre como a tecnologia transforma ideias em soluções, e agora estou dando meus primeiros passos em desenvolvimento Front-End.
+                <br><br>
+                Este portfólio é o primeiro de muitos projetos que virão. Aqui, compartilho o que estou aprendendo, experimentando e criando. Minha meta é evoluir a cada linha de código, explorando novas ferramentas e transformando desafios em oportunidades para aprender mais.
+                <br><br>
+                Se quiser acompanhar essa jornada (ou até fazer parte dela), veja meus projetos e entre em contato! 
+            </p>
+        </div>
+
+        <div class="sobreImagem">
+            <img src="img/tino.jpg" alt="Foto de Tino" class="fotoPerfil">
+            <div class="btnRedes">
+                <a href="https://www.instagram.com/tino.bnavarro?igsh=ZWhjZGk3MDhocWF6&utm_source=qr" target="_blank"><button><i class="bi bi-instagram"></i></button></a>
+                <a href="https://www.linkedin.com/in/tino-markus-bueno-navarro" target="_blank"><button><i class="bi bi-linkedin"></i></button></a>
+                <a href="https://github.com/tino-navarro" target="_blank"><button><i class="bi bi-github"></i></button></a>
+            </div>
+        </div>
+
+    </div>
+    </section>
+
+    <section id="projetos" class="projetos">
+        <h2 class="projetosTitulo">Meus projetos</h2>
+        <div class="projetosBox">
+
+            <div class="projetosCard">
+                <img src="img/projetoShooter.jpg" alt="Projeto 1" class="projetosImagens">
+                <div class="textosProjetosBox">
+                    <h3 class="infoProjetos">FrontLine Fury - PyGame</h3>
+                    <p class="paragrafoProjetos">Game scrolling shooter feito na biblioteca PyGame da linguagem Python!</p>
+                </div>
+            </div>
+
+            <div class="projetosCard">
+                <img src="img/projetoJava.jpg" alt="Projeto 2" class="projetosImagens">
+                <div class="textosProjetosBox">
+                    <h3 class="infoProjetos">Sistema de biblioteca</h3>
+                    <p class="paragrafoProjetos">Sistema para bibliotecas feito inteiramente em Java</p>
+                </div>
+            </div>
+            
+        </div>
+
+    </section>
+
+    <section id="contatos" class="contatos">
+        <h2 class="contatosTitulo">Entre em contato!</h2>
+        
+        <form method="post" class="formularioContato" id="formulario">
+
+            <div class="grupoForm">
+                <input placeholder="Seu nome: " required class="campoForm" id="name">
+            </div>
+
+            <div class="grupoForm">
+                <input placeholder="Seu e-mail: " required class="campoForm" id="email">
+            </div>
+            
+            <div class="grupoForm">
+                <input placeholder="Seu celular: " class="campoForm">
+            </div>
+
+            <div class="grupoForm">
+                <textarea class="campoForm" required placeholder="Digite sua mensagem" id="subject"></textarea>
+            </div>
+
+            <div class="btnEnviar">
+                <input type="submit" value="ENVIAR" class="campoForm" id="submitBtn">
+            </div>
+        </form>
+
+    </section>
+
+    <footer>
+        <div>
+            <h2 class="footerSocial">Acompanhe as redes sociais!<h2>
+        </div>
+        <div class="linhaRodape">
+            <div class="btnRedes">
+                <a href="https://www.instagram.com/tino.bnavarro?igsh=ZWhjZGk3MDhocWF6&utm_source=qr"><button><i class="bi bi-instagram"></i></button></a>                    
+                <a href="https://www.linkedin.com/in/tino-markus-bueno-navarro"><button><i class="bi bi-linkedin"></i></button></a>
+                <a href="https://github.com/tino-navarro"><button><i class="bi bi-github"></i></button></a>
+            </div>    
+        </div>
+           
+        
+
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="threads.js"></script>
+    
+</body>
+</html>
